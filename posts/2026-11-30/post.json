@@ -1,0 +1,93 @@
+{
+  "id": "2026-11-30-selling-offers-basics",
+  "pillar": "seller-tip",
+  "slot": "Mon",
+  "theme": "forest",
+  "post_at": "2026-11-30 18:00",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Seller tip",
+      "title": "Selling in BC?",
+      "subtitle": "5 offer rules to know before the first one lands (and your heart rate spikes)",
+      "footer": "Save this for later"
+    },
+    {
+      "type": "tip",
+      "num": 1,
+      "title": "You see every offer",
+      "body": "Your licensee must tell you about all offers submitted on your home. Not just the ones they like. All of them."
+    },
+    {
+      "type": "tip",
+      "num": 2,
+      "title": "Change one thing, it's a counter",
+      "body": "Change anything at all on a buyer's offer and you've rejected it. Your changes become a counter-offer. Yes, even one tiny number."
+    },
+    {
+      "type": "tip",
+      "num": 3,
+      "title": "Read the subjects",
+      "body": "Subject clauses must be carefully and precisely worded. Fewer subjects generally means a more serious buyer. Not a rule, just a good sign."
+    },
+    {
+      "type": "tip",
+      "num": 4,
+      "title": "The 3-day cooling-off",
+      "body": "For most BC homes, buyers can back out within 3 business days of acceptance. It can't be waived. A buyer who backs out pays you 0.25% of the price."
+    },
+    {
+      "type": "tip",
+      "num": 5,
+      "title": "Selling a strata?",
+      "body": "Buyers usually ask for a Form B. Your strata must provide it within 7 days, with the rules, budget and latest depreciation report. Light reading."
+    },
+    {
+      "type": "tip",
+      "kicker": "Winter bonus",
+      "title": "Lights on, paths clear",
+      "body": "Dark by late afternoon? Turn on every light before showings and keep walkways and steps clear. Nobody falls in love with a puddle."
+    },
+    {
+      "type": "cta",
+      "title": "Thinking about selling?",
+      "body": "Ask me anything about how offers work in BC. Questions are free. So is the reassurance.",
+      "handle": "@homeswithdylan",
+      "brokerage": "eXp Realty"
+    }
+  ],
+  "caption": "Selling a home in BC? Here's how offers work, before the first one lands 🏡 (Breathe. You've got this.)\n\n1️⃣ You see every offer: your licensee must tell you about all offers submitted on your property\n2️⃣ Change anything at all on a buyer's offer and you've rejected it. Your version becomes a counter-offer\n3️⃣ Subject clauses must be carefully and precisely worded. Fewer subjects generally means a more serious buyer\n4️⃣ The home buyer rescission period: for most residential properties, buyers can rescind within 3 business days after acceptance (weekends and holidays don't count). It can't be waived by the buyer or the seller. If a buyer rescinds, they pay you 0.25% of the purchase price\n5️⃣ Selling a strata? Buyers usually ask for a Form B Information Certificate. The strata must provide it within 7 days of a request, with the rules, current budget and most recent depreciation report attached\n\n❄️ Winter bonus: it's dark early, so turn every light on before showings and keep paths and steps clear\n\nEvery sale is different, so get advice on your own situation before you sign anything.\n\n📌 Save this, and send it to the friend who's \"just thinking about\" listing in the spring 👀\n\nDylan Jones | eXp Realty\n\n#VictoriaBC #YYJ #VictoriaRealEstate #SellingAHome #HomeSellerTips",
+  "alt_text": "Home seller tips for Victoria and BC: you see every offer, changes make a counter-offer, subject clauses, the 3-business-day home buyer rescission period and the strata Form B.",
+  "sources": [
+    {
+      "claim": "Licensee must advise seller of all offers submitted; changing anything on the buyer's offer = rejecting it (counter-offer)",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/selling-home/offers-buyers",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Subject clauses must be carefully and precisely worded; fewer generally indicate a more serious buyer",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/selling-home/offers-buyers",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Home buyer rescission period: 3 business days after acceptance, weekends/holidays excluded; covers most residential property (exclusions: leased land, leasehold, auction, court-ordered); cannot be waived by buyer or seller; buyer pays seller 0.25% of price",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/home-buyer-rescission-period",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "No announced changes to the rescission period found (BCFSA pages list none since Jan 3, 2023 start)",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/home-buyer-rescission-period",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Form B: strata must provide within 7 days of request; attaches rules, current budget, most recent depreciation report (and electrical planning reports); max fee $35 + 25¢/page",
+      "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/paperwork-for-buyers-and-sellers/form-b-information-certificate",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "No Form B changes announced; 'legislative changes in progress: none to report'",
+      "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/legislation-and-changes/changes-to-legislation",
+      "checked": "2026-11-29"
+    }
+  ]
+}

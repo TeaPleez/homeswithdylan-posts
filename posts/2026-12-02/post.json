@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-02-rainy-day-walks",
+  "pillar": "hidden-gems",
+  "slot": "Wed",
+  "theme": "ocean",
+  "post_at": "2026-12-02 18:00",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Local walks",
+      "title": "6 Victoria winter walks",
+      "subtitle": "For when you need fresh air and the forecast says \"lol, no\"",
+      "footer": "Save this for later"
+    },
+    {
+      "type": "tip",
+      "num": 1,
+      "title": "Ogden Point Breakwater",
+      "body": "762 metres out into the ocean, barrier-free, and home to the Unity Wall mural. Hold onto your hat. Seriously."
+    },
+    {
+      "type": "tip",
+      "num": 2,
+      "title": "Beacon Hill Park",
+      "body": "About 74 hectares of paths, flower beds and Garry oaks, plus Mile 0 of the Trans-Canada Highway. Only about 8,000 km to go."
+    },
+    {
+      "type": "tip",
+      "num": 3,
+      "title": "Swan Lake Sanctuary",
+      "body": "A level floating boardwalk and an easy loop in Saanich. Open dawn to dusk. No dogs here, so the ducks get some peace."
+    },
+    {
+      "type": "tip",
+      "num": 4,
+      "title": "Esquimalt Lagoon",
+      "body": "A migratory bird sanctuary since 1931, in Colwood. Bring binoculars, and keep dogs leashed outside the off-leash area."
+    },
+    {
+      "type": "tip",
+      "num": 5,
+      "title": "Galloping Goose",
+      "body": "55 km from Victoria to Sooke along an old railway line. You don't have to do all of it. Nobody's checking."
+    },
+    {
+      "type": "tip",
+      "num": 6,
+      "title": "PKOLS (Mount Doug)",
+      "body": "Climb to the 225 m summit for a 360° view of the ocean and Mount Baker. Your calves will file a complaint. Worth it."
+    },
+    {
+      "type": "cta",
+      "title": "Where's your go-to walk?",
+      "body": "Tell me in the comments. I'm always looking for a new excuse to buy better rain boots.",
+      "handle": "@homeswithdylan",
+      "brokerage": "eXp Realty"
+    }
+  ],
+  "caption": "Victoria winter walks for rainy-season cabin fever 🌧️🥾 Six local favourites, no sunshine required (it's optional, like the umbrella that flips inside out).\n\n1️⃣ Ogden Point Breakwater: 762 metres out into the ocean, barrier-free, with the Unity Wall mural\n2️⃣ Beacon Hill Park: about 74 hectares of paths and Garry oaks, plus Mile 0 of the Trans-Canada Highway\n3️⃣ Swan Lake Christmas Hill Nature Sanctuary: a level floating boardwalk, open dawn to dusk. No dogs (service dogs excepted)\n4️⃣ Esquimalt Lagoon: a migratory bird sanctuary since 1931. Dogs on leash, except in the off-leash area\n5️⃣ Galloping Goose Regional Trail: 55 km from Victoria to Sooke along an old railway line\n6️⃣ PKOLS (Mount Douglas Park): 225 m summit with a 360° view. Check Saanich's website for trail notices before you go\n\nDress for wet and windy, and keep off the breakwater edge in a storm.\n\n📌 Save this, and send it to the friend who says \"there's nothing to do when it rains\" ☔\n\nDylan Jones | eXp Realty\n\n#VictoriaBC #YYJ #VictoriaRealEstate #VictoriaWalks #ExploreVictoria",
+  "alt_text": "Six winter walks in Victoria BC: Ogden Point Breakwater, Beacon Hill Park, Swan Lake Nature Sanctuary, Esquimalt Lagoon, the Galloping Goose trail and PKOLS Mount Douglas Park.",
+  "sources": [
+    {
+      "claim": "Ogden Point breakwater is 762 m, barrier-free, home to Na'Tsa'Maht Unity Wall mural",
+      "url": "https://gvha.ca/?p=1997",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Beacon Hill Park roughly 740,000 m² (≈74 ha, my conversion); Mile 0 of the 8,000-km Trans-Canada Highway; Garry oak ecosystem; dogs on leash except leash-optional area south of Dallas Rd",
+      "url": "https://www.victoria.ca/parks-recreation/parks-trails/our-parks/beacon-hill-park",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Swan Lake: level floating boardwalk, easy loop; grounds open dawn to dusk daily; dogs prohibited (bylaw 7462), service dogs permitted",
+      "url": "https://www.swanlake.bc.ca/visitors-guide/",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Esquimalt Lagoon Migratory Bird Sanctuary established Dec 12, 1931, 134 ha, Colwood; dogs on leash, off-leash area west of washrooms",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/migratory-bird-sanctuaries/locations/esquimalt-lagoon.html",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Galloping Goose: 55 km, Victoria to Sooke, originally built as a railway; part of Trans Canada Trail",
+      "url": "https://www.crd.ca/node/6655",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "PKOLS summit 225 m, 360-degree view incl. ocean and Mount Baker; current trail notices/closures listed on Saanich page",
+      "url": "https://www.saanich.ca/EN/main/parks-recreation-community/parks/parks-trails-amenities/signature-parks/pkols-mount-douglas-park.html",
+      "checked": "2026-11-29"
+    }
+  ]
+}

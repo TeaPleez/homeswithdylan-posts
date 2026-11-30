@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-04-myth-assessed-value",
+  "pillar": "myth-buster",
+  "slot": "Fri",
+  "post_at": "2026-12-04 12:00",
+  "theme": "sand",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Myth vs. fact",
+      "title": "“Assessed value = sale price.”",
+      "subtitle": "Close. It's a snapshot from last summer.",
+      "footer": "Save this for January"
+    },
+    {
+      "type": "tip",
+      "kicker": "Fact",
+      "title": "It's a July 1 snapshot",
+      "body": "BC Assessment values every property in BC as of July 1. The notice you get in January is based on what your home could have sold for on July 1 of the previous year."
+    },
+    {
+      "type": "tip",
+      "kicker": "Reno timing",
+      "title": "October 31 counts too",
+      "body": "Renovations, new construction or zoning changes are reflected based on your property's condition and permitted use as of October 31. A reno finished in November waits a year."
+    },
+    {
+      "type": "tip",
+      "kicker": "What it's for",
+      "title": "Fair property taxes",
+      "body": "One common valuation date for every property gives an equitable base for property taxation. That's its job."
+    },
+    {
+      "type": "tip",
+      "kicker": "Why it can differ",
+      "title": "Markets move",
+      "body": "Today's value depends on what buyers will pay now. Market changes since July 1 can mean a different number than your notice."
+    },
+    {
+      "type": "tip",
+      "kicker": "Mail's coming",
+      "title": "In the mail Dec. 31",
+      "body": "Assessment notices are mailed to owners on December 31. Think something's wrong? Contact BC Assessment as early as you can in January."
+    },
+    {
+      "type": "tip",
+      "kicker": "Mark the date",
+      "title": "January 31 deadline",
+      "body": "Want an independent review? File a notice of complaint with the assessor by January 31."
+    },
+    {
+      "type": "cta",
+      "title": "Curious what your home could sell for today?",
+      "body": "Send me a message and I'll walk you through what's selling near you.",
+      "handle": "@homeswithdylan",
+      "brokerage": "eXp Realty"
+    }
+  ],
+  "caption": "BC property assessment vs. market value: they're not the same number 🏠 (Your January envelope is a July snapshot, not a crystal ball.)\n\n1️⃣ BC Assessment values every property in BC as of July 1. January's notice reflects what your home could have sold for on July 1 of the previous year\n2️⃣ Physical condition and permitted use are set as of October 31, so renovations or zoning changes after that date show up the following year\n3️⃣ One common valuation date gives an equitable base for property taxation. That's the assessment's job\n4️⃣ Market changes since July 1 can mean your home's value today is different from your notice\n5️⃣ Notices are mailed December 31. If something looks wrong, contact BC Assessment early in January. The deadline to request an independent review is January 31\n\nCurious what your home could sell for today? Send me a message and I'll walk you through what's selling near you.\n\n📌 Save this, and send it to the neighbour who frames their assessment notice 🖼️\n\nDylan Jones | eXp Realty\n\n#VictoriaBC #YYJ #VictoriaRealEstate #BCAssessment #PropertyAssessment",
+  "alt_text": "Myth vs fact on BC property assessments in Victoria: assessments reflect market value as of July 1 and physical condition as of October 31, notices are mailed December 31, and the review deadline is January 31.",
+  "sources": [
+    {
+      "claim": "BC Assessment estimates market value of all BC properties as of July 1 each year; January notice is based on what the property could have sold for on July 1 of the previous year",
+      "url": "https://info.bcassessment.ca/nho",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Assessment reflects physical condition and permitted use (zoning) as of October 31; renovations considered based on condition as of Oct 31",
+      "url": "https://info.bcassessment.ca/news/Pages/How-October-31-impacts-property-values.aspx",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Common valuation date ensures an equitable property assessment base for property taxation",
+      "url": "https://info.bcassessment.ca/news/Pages/Lower-Mainland-2024-Property-Assessments-in-the-Mail.aspx",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Changing market conditions between a sale date and July 1 are considered (values can differ from current market)",
+      "url": "https://info.bcassessment.ca/services-and-products/Pages/Valuation-Date-Physical-Condition-Date.aspx",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Assessment notices mailed to owners December 31; January 31 is the Property Assessment Review Panel deadline to file a notice of complaint with the assessor",
+      "url": "https://info.bcassessment.ca/Services-products/Understanding-the-assessment-process",
+      "checked": "2026-11-29"
+    },
+    {
+      "claim": "Owners who disagree should contact BC Assessment as soon as possible in January",
+      "url": "https://info.bcassessment.ca/news/Pages/Lower-Mainland-2024-Property-Assessments-in-the-Mail.aspx",
+      "checked": "2026-11-29"
+    }
+  ]
+}
