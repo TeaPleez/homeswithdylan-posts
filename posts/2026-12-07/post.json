@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-07-holiday-home-safety",
+  "pillar": "home-care-seasonal",
+  "slot": "Mon",
+  "post_at": "2026-12-07 18:00",
+  "theme": "forest",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Victoria homeowners",
+      "title": "Deck the halls, safely.",
+      "subtitle": "7 holiday home checks, straight from B.C.'s fire safety tips",
+      "footer": "Save this for decorating day"
+    },
+    {
+      "type": "tip",
+      "num": 1,
+      "title": "Water the tree. Daily.",
+      "body": "A real tree needs water every day so it doesn't dry out. Keep it at least 1 metre (3 ft) from fireplaces, heaters, vents and candles.",
+      "note": "Remove it once it's dry. Not in the garage, not against the house."
+    },
+    {
+      "type": "tip",
+      "num": 2,
+      "title": "Inspect your lights",
+      "body": "Replace strings with worn or broken cords or loose bulbs. Use indoor lights indoors and outdoor lights outdoors. Nobody wins the Most Tangled Lights award."
+    },
+    {
+      "type": "tip",
+      "num": 3,
+      "title": "Three strands, max",
+      "body": "Don't link more than three strands of lights together, and hang them with clips, not nails."
+    },
+    {
+      "type": "tip",
+      "num": 4,
+      "title": "Lights off at bedtime",
+      "body": "Turn off tree lights before you leave home or go to bed. The tree will survive the night without an audience."
+    },
+    {
+      "type": "tip",
+      "num": 5,
+      "title": "Mind the candles",
+      "body": "Never leave one burning unattended. Keep lit candles at least 30 cm (12 in) from anything that can burn, or switch to flameless ones."
+    },
+    {
+      "type": "tip",
+      "num": 6,
+      "title": "Stay with the stove",
+      "body": "Stay in the kitchen when frying, grilling or broiling.",
+      "note": "Grease fire? Slide a lid on and turn off the burner. Never use water."
+    },
+    {
+      "type": "tip",
+      "num": 7,
+      "title": "Test your alarms",
+      "body": "Test smoke alarms at least once a month and replace them at 10 years old. Put CO alarms on each level and near sleeping areas."
+    },
+    {
+      "type": "cta",
+      "title": "Merry, bright, and not on fire.",
+      "body": "Questions about your home, or thinking about a move in the new year? Send me a message anytime.",
+      "handle": "@homeswithdylan",
+      "brokerage": "eXp Realty"
+    }
+  ],
+  "caption": "Victoria holiday home safety: 7 quick checks before you deck the halls 🎄 (Because \"festive\" and \"fire truck in the driveway\" shouldn't go together.)\n\n1️⃣ Water a real tree every day, and keep it at least 1 metre (3 ft) from fireplaces, heaters, vents and candles. Once it's dry, it goes: not in the garage, not against the house\n2️⃣ Replace light strings with worn or broken cords or loose bulbs. Indoor lights inside, outdoor lights outside\n3️⃣ Link no more than three strands of lights, and hang them with clips, not nails\n4️⃣ Turn off tree lights before you leave home or go to bed\n5️⃣ Never leave a candle burning unattended. Keep it at least 30 cm (12 in) from anything that can burn, or go flameless\n6️⃣ Stay in the kitchen when frying, grilling or broiling. Grease fire? Slide a lid on and turn off the burner. Never use water\n7️⃣ Test smoke alarms at least once a month and replace them when they're 10 years old. Put carbon monoxide alarms on each level and near sleeping areas\n\nTips are from B.C.'s Office of the Fire Commissioner. If there's a fire, get out, close the door and call 911 from outside.\n\n📌 Save this, and send it to the friend whose tree is already crunchy 🌲\n\nDylan Jones | eXp Realty\n\n#VictoriaBC #YYJ #VictoriaRealEstate #HolidaySafety #HomeMaintenance",
+  "alt_text": "Victoria holiday home safety checklist: water the Christmas tree daily and keep it 1 metre from heat, check holiday lights, link no more than three strands, turn lights off at night, watch candles and cooking, and test smoke and carbon monoxide alarms.",
+  "sources": [
+    {
+      "claim": "Water a live tree daily; keep at least 3 ft (1 m) from heat sources incl. fireplaces, radiators, candles, heat vents; remove when dry, not left in home/garage or against outside of house",
+      "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/fire-safety-toolkits/seasonal-celebrations-fire-safety-toolkit",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Replace strings with worn/broken cords or loose bulb connections; indoor/outdoor lights only in intended setting; hang with clips not nails; link no more than three strands; turn off tree lights before leaving home or going to bed",
+      "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/fire-safety-toolkits/seasonal-celebrations-fire-safety-toolkit",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Never leave a burning candle unattended; keep lit candles at least 30 cm (12 in) from anything that can burn; consider flameless candles",
+      "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/fire-safety-toolkits/seasonal-celebrations-fire-safety-toolkit",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Stay in kitchen when frying, grilling, broiling; grease fire: slide lid over pan, turn off burner, never pour water; if in doubt get out, close door, call 911 from outside",
+      "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/fire-safety-toolkits/seasonal-celebrations-fire-safety-toolkit",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Test smoke alarms at least once a month; replace when 10 years old (page last updated Sept 2, 2026)",
+      "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/fire-safety-toolkits/smoke-alarms-toolkit",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Install CO alarms on each level of the home and near sleeping areas (page last updated Sept 2, 2026)",
+      "url": "https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-safety-education/carbon-monoxide-safety",
+      "checked": "2026-12-06"
+    }
+  ]
+}

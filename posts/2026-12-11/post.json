@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-11-deposits-explainer",
+  "pillar": "bc-explainer",
+  "slot": "Fri",
+  "post_at": "2026-12-11 12:00",
+  "theme": "sand",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "BC explainer",
+      "title": "Where does the deposit go?",
+      "subtitle": "Spoiler: not into your agent's pocket.",
+      "footer": "Save this before you write an offer"
+    },
+    {
+      "type": "tip",
+      "kicker": "The basics",
+      "title": "A good-faith gesture",
+      "body": "A deposit shows the seller you're serious. It isn't required for a binding contract, and it's added to your down payment when the sale completes."
+    },
+    {
+      "type": "tip",
+      "kicker": "How much?",
+      "title": "Often 5% to 10%",
+      "body": "BCFSA says 5 to 10 per cent of the price is typical, but the amount is negotiable."
+    },
+    {
+      "type": "tip",
+      "kicker": "When?",
+      "title": "Timing is negotiable",
+      "body": "It's usually paid when the offer is accepted or when subjects are removed. Your contract sets the deadline."
+    },
+    {
+      "type": "tip",
+      "kicker": "Who holds it?",
+      "title": "Usually the buyer's brokerage",
+      "body": "It goes promptly into the brokerage's trust account. A licensee can't personally hold your cheque. Ask for a receipt."
+    },
+    {
+      "type": "tip",
+      "kicker": "Whose side?",
+      "title": "A neutral stakeholder",
+      "body": "The brokerage holds it for neither buyer nor seller, even though it represents one of them. Switzerland, but with paperwork."
+    },
+    {
+      "type": "tip",
+      "kicker": "Deal falls through?",
+      "title": "It's not automatic",
+      "body": "Didn't remove your subjects? You don't automatically get the deposit back. Buyer and seller both sign a release (rescission is the exception)."
+    },
+    {
+      "type": "tip",
+      "kicker": "Can't agree?",
+      "title": "A judge may decide",
+      "body": "The brokerage can't release it without both parties' agreement. It may pay the money into BC Supreme Court so a judge can decide."
+    },
+    {
+      "type": "tip",
+      "kicker": "Fun fact",
+      "title": "The interest",
+      "body": "Unless your contract says otherwise, interest earned on the deposit goes to the Real Estate Foundation of BC. Not your agent. Not the seller."
+    },
+    {
+      "type": "cta",
+      "title": "Writing an offer soon?",
+      "body": "Every contract is different, so get legal advice on yours. Questions about the process? Send me a message.",
+      "handle": "@homeswithdylan",
+      "brokerage": "eXp Realty"
+    }
+  ],
+  "caption": "Buying a home in BC? Here's how real estate deposits work 🏡💰 (Short answer: it's not in anyone's back pocket. Long answer below.)\n\n1️⃣ A deposit is a good-faith gesture. It isn't required for a binding contract, and it's added to your down payment when the sale completes\n2️⃣ BCFSA says 5 to 10 per cent of the price is typical, but the amount is negotiable\n3️⃣ Timing is negotiable too. It's usually paid when the offer is accepted or when subjects are removed\n4️⃣ It's usually held by the buyer's brokerage, promptly deposited in its trust account. A licensee can't personally hold your cheque. Ask for a receipt\n5️⃣ The brokerage holds it as a neutral stakeholder, for neither the buyer nor the seller\n6️⃣ Subjects not removed? You don't automatically get it back: buyer and seller both sign a release. The home buyer rescission period is the exception\n7️⃣ No agreement? The brokerage can't release it, and may pay it into BC Supreme Court so a judge can decide\n8️⃣ Unless your contract says otherwise, interest goes to the Real Estate Foundation of BC\n\nIf someone other than a brokerage will hold your deposit, get independent legal advice first. Every contract is different, so get advice on yours before you sign.\n\n📌 Save this, and send it to the friend writing their first offer this winter ✍️\n\nDylan Jones | eXp Realty\n\n#VictoriaBC #YYJ #VictoriaRealEstate #HomeBuyingTips #FirstTimeHomeBuyer",
+  "alt_text": "BC real estate deposits explained for home buyers: a good-faith gesture often 5 to 10 percent, timing negotiable, held in the brokerage trust account as a neutral stakeholder, released only when buyer and seller agree, and interest goes to the Real Estate Foundation of BC.",
+  "sources": [
+    {
+      "claim": "Deposit is a good-faith gesture, not required for a binding contract; added to down payment on completion",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/consumer-resources/consumer-guide-deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "5 to 10 per cent typical, any amount negotiable",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/consumer-resources/consumer-guide-deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Timing negotiable; usually when offer accepted or when buyer removes subjects",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/consumer-resources/consumer-guide-deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Usually held by buyer's brokerage; RESA requires prompt deposit into brokerage trust account; a real estate professional can't personally hold a cheque; best practice to get a receipt; third-party holder: get independent legal advice",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/consumer-resources/consumer-guide-deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Brokerage holds deposit as neutral stakeholder, not for the benefit of buyer or seller, even though it represents one party",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/consumer-resources/consumer-guide-deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Subjects not removed: deposit not automatically returned; both parties sign a release, except when exercising right of rescission",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/buying-home/deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Brokerage can't release without both parties' agreement; may pay funds into BC Supreme Court so a judge decides",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/buying-home/deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Unless contract says otherwise, interest goes to the Real Estate Foundation of B.C.",
+      "url": "https://www.bcfsa.ca/public-resources/real-estate/buying-home/deposits",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "No announced changes to deposit rules found (search of BCFSA/gov.bc.ca news, Dec 6 2026)",
+      "url": "https://www.bcfsa.ca/about-us/news/blog/charting-course-amidst-change-bcfsas-2026-27-real-estate-priorities",
+      "checked": "2026-12-06"
+    }
+  ]
+}

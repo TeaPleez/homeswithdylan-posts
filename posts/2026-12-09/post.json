@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-09-festive-outings",
+  "pillar": "seasonal-local",
+  "slot": "Wed",
+  "post_at": "2026-12-09 18:00",
+  "theme": "ocean",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Greater Victoria",
+      "title": "Festive plans, sorted.",
+      "subtitle": "5 holiday outings around Victoria this December",
+      "footer": "Save this for the weekend"
+    },
+    {
+      "type": "tip",
+      "num": 1,
+      "title": "Butchart Gardens",
+      "body": "The Magic of Christmas runs Dec 1 to Jan 6 in Brentwood Bay: lights, carollers and the Twelve Days of Christmas.",
+      "note": "Closed Christmas Day. Booking a timed ticket ahead is strongly recommended."
+    },
+    {
+      "type": "tip",
+      "num": 2,
+      "title": "Gingerbread Showcase",
+      "body": "Habitat Victoria's 18th annual, at the Hotel Grand Pacific until Jan 3. Vote for your favourite and donate. The only homes I'll never show you."
+    },
+    {
+      "type": "tip",
+      "num": 3,
+      "title": "Holidays at Hatley",
+      "body": "Hatley Castle in Colwood, Dec 12, 13, 19 and 20, 11 am to 4 pm. Guided tours and a seasonal drink. Kids 5 and under free."
+    },
+    {
+      "type": "tip",
+      "num": 4,
+      "title": "Bastion Square market",
+      "body": "Downtown, Thursday to Sunday, noon to 5:30 pm, until Dec 24. Shop local and pretend you're not buying something for yourself."
+    },
+    {
+      "type": "tip",
+      "num": 5,
+      "title": "Bilston Creek Farm",
+      "body": "The Yuletide Market in Metchosin, Fri to Sun, 10 am to 4 pm, until Dec 20. $5 day pass (16 and under free), redeemable toward a purchase."
+    },
+    {
+      "type": "cta",
+      "title": "What's on your holiday list?",
+      "body": "Tell me in the comments. Check each organizer's website for tickets and hours before you head out.",
+      "handle": "@homeswithdylan",
+      "brokerage": "eXp Realty"
+    }
+  ],
+  "caption": "Things to do in Victoria this December: 5 festive outings around Greater Victoria 🎄✨ (Pick one per weekend and call it a tradition.)\n\n1️⃣ The Butchart Gardens: The Magic of Christmas, Dec 1 to Jan 6 in Brentwood Bay. Lights, carollers and the Twelve Days of Christmas. Closed Christmas Day; booking a timed ticket ahead is strongly recommended\n2️⃣ Habitat Victoria's 18th annual Gingerbread Showcase: at the Hotel Grand Pacific until Jan 3. Vote for your favourite and donate. It's Habitat Victoria's big fundraiser for local families working toward affordable homeownership 🏠\n3️⃣ Holidays at Hatley Castle: Colwood, Dec 12, 13, 19 and 20, 11 am to 4 pm. Guided tours and a seasonal drink; kids 5 and under free\n4️⃣ Bastion Square Winter Market: downtown, Thursday to Sunday, noon to 5:30 pm, until Dec 24\n5️⃣ Bilston Creek Farm Yuletide Market: Metchosin, Friday to Sunday, 10 am to 4 pm, until Dec 20. $5 day pass (16 and under free), redeemable toward a purchase\n\nDetails can change, so check each organizer's website for tickets and hours before you go.\n\n📌 Save this, and tag the friend who's in charge of holiday plans 🎁\n\nDylan Jones | eXp Realty\n\n#VictoriaBC #YYJ #VictoriaRealEstate #ChristmasInVictoria #ThingsToDoVictoria",
+  "alt_text": "Five holiday things to do in Victoria BC this December: Butchart Gardens Magic of Christmas, Habitat Victoria Gingerbread Showcase, Holidays at Hatley Castle, Bastion Square Winter Market and Bilston Creek Farm Yuletide Market.",
+  "sources": [
+    {
+      "claim": "Magic of Christmas Dec 1 - Jan 6 (2026 season); carollers; Twelve Days of Christmas walk-through; closed Christmas Day; strongly recommend booking a timed entrance ticket",
+      "url": "https://butchartgardens.com/christmas",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Habitat Victoria 18th annual Gingerbread Showcase, Nov 20, 2026 - Jan 3, 2027, Hotel Grand Pacific; attendees encouraged to vote and donate; fundraiser helping local families into affordable homeownership",
+      "url": "https://www.habitatvictoria.com/gingerbread",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Holidays at Hatley Castle: Dec 12, 13, 19, 20, 2026, 11 am - 4 pm; guided tours, seasonal beverage; tickets $16.80-$27.30, children 5 and under free",
+      "url": "https://www.royalroads.ca/events/holidays-hatley-castle",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Bastion Square winter market Nov 12 - Dec 24, 2026, Thursday-Sunday, 12 pm - 5:30 pm (organizer page; Tourism Victoria lists other hours)",
+      "url": "https://www.bastionsquarevictoria.ca/bastion-square-market.html",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Bilston Creek Farm Yuletide Market Nov 6 - Dec 20, 2026, weekends Fri-Sun (Dec 11-13, 18-20), 10 am - 4 pm; $5 single-day pass, 16 and under free, redeemable for credit toward a farm product/food/beverage; 4185 Metchosin Rd",
+      "url": "https://bilston.ca/yuletide-market-series-2026/",
+      "checked": "2026-12-06"
+    },
+    {
+      "claim": "Fri-Sun schedule for Bilston Creek Farm market",
+      "url": "https://www.tourismvictoria.com/events/bilston-creek-farm-2026-yuletide-market-series",
+      "checked": "2026-12-06"
+    }
+  ]
+}
